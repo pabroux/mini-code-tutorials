@@ -39,7 +39,7 @@ mise install
 
 ## Usage
 
-Everything is well explained in the [`cli_parser.py`](https://github.com/pabroux/mini-code-tutorials/blob/master/tutorial/language/python/argparse/src/cli_parser.py) script, in the `src` folder.
+Everything is well explained in the [`cli_parser.py`](https://github.com/pabroux/mini-code-tutorials/blob/main/tutorial/language/python/argparse/src/cli_parser.py) script, in the `src` folder.
 
 To test, run the script directly:
 ```zsh

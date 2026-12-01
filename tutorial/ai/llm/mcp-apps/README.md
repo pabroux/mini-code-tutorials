@@ -10,7 +10,7 @@ This tutorial explains how to create a MCP server offering a MCP Apps.
 MCP Apps is the first major extension of the MCP framework, enabling developers to build interactive UI applications that render directly within MCP hosts such as Claude Desktop or VS Code. Each MCP App connects to an MCP Server, which handles backend logic, data exchange, and communication between the app and the host environment.
 
 > [!TIP]
-> Find a tutorial about [MCP server](https://github.com/pabroux/mini-code-tutorials/tree/master/tutorial/ai/llm/mcp).
+> Find a tutorial about [MCP server](https://github.com/pabroux/mini-code-tutorials/tree/main/tutorial/ai/llm/mcp).
 
 ## How to use the tutorial?
 
@@ -42,7 +42,7 @@ This last command will output a single file in the `src/dist` folder: `mcp-app.h
 
 ## Usage
 
-Everything is well explained in the scripts of the `src` folder: [`mcp-app.html`](https://github.com/pabroux/mini-code-tutorials/blob/master/tutorial/ai/llm/mcp-apps/src/mcp-app.html), [`mcp-app.ts`](https://github.com/pabroux/mini-code-tutorials/blob/master/tutorial/ai/llm/mcp-apps/src/mcp-app.ts) and [`server.ts`](https://github.com/pabroux/mini-code-tutorials/blob/master/tutorial/ai/llm/mcp-apps/src/server.ts).
+Everything is well explained in the scripts of the `src` folder: [`mcp-app.html`](https://github.com/pabroux/mini-code-tutorials/blob/main/tutorial/ai/llm/mcp-apps/src/mcp-app.html), [`mcp-app.ts`](https://github.com/pabroux/mini-code-tutorials/blob/main/tutorial/ai/llm/mcp-apps/src/mcp-app.ts) and [`server.ts`](https://github.com/pabroux/mini-code-tutorials/blob/main/tutorial/ai/llm/mcp-apps/src/server.ts).
 
 You need to run a MCP server and a MCP client to make it work. 
 

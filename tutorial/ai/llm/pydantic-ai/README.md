@@ -24,7 +24,7 @@ A language model reasons step by step and writes text ("System 2"). A **decision
 
 In Pydantic AI, an agent built for one runs on the other by changing the model. The only work is shaping the types so that a decision model can answer them:
 
-| | [`llm_agent.py`](https://github.com/pabroux/mini-code-tutorials/blob/master/tutorial/ai/llm/pydantic-ai/src/llm_agent.py) | [`jev_agent.py`](https://github.com/pabroux/mini-code-tutorials/blob/master/tutorial/ai/llm/pydantic-ai/src/jev_agent.py) |
+| | [`llm_agent.py`](https://github.com/pabroux/mini-code-tutorials/blob/main/tutorial/ai/llm/pydantic-ai/src/llm_agent.py) | [`jev_agent.py`](https://github.com/pabroux/mini-code-tutorials/blob/main/tutorial/ai/llm/pydantic-ai/src/jev_agent.py) |
 |---|---|---|
 | Model | `anthropic:claude-sonnet-5-5` | `typesafe:jev-latest` |
 | Output | free-form `str`, `float` in [-1, 1] | `Literal`, `float` in [0, 1] (a probability) |
@@ -60,7 +60,7 @@ source .venv/bin/activate
 
 ## Usage
 
-Everything is well explained in the [`llm_agent.py`](https://github.com/pabroux/mini-code-tutorials/blob/master/tutorial/ai/llm/pydantic-ai/src/llm_agent.py) and [`jev_agent.py`](https://github.com/pabroux/mini-code-tutorials/blob/master/tutorial/ai/llm/pydantic-ai/src/jev_agent.py) scripts, in the `src` folder. Read `llm_agent.py` first.
+Everything is well explained in the [`llm_agent.py`](https://github.com/pabroux/mini-code-tutorials/blob/main/tutorial/ai/llm/pydantic-ai/src/llm_agent.py) and [`jev_agent.py`](https://github.com/pabroux/mini-code-tutorials/blob/main/tutorial/ai/llm/pydantic-ai/src/jev_agent.py) scripts, in the `src` folder. Read `llm_agent.py` first.
 
 To test, run the scripts directly:
 ```zsh

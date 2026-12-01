@@ -1,6 +1,6 @@
 # Python Memoization
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pabroux/mini-code-tutorials/blob/master/tutorial/langage/python/memoize/src/memoize.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pabroux/mini-code-tutorials/blob/main/tutorial/language/python/memoize/src/memoize.ipynb)
 
 This tutorial explains how to memoize a function in Python.
 
@@ -12,7 +12,7 @@ This save time when an expensive or I/O bound function is periodically called wi
 ## How to use the tutorial?
 
 Two versions are available:
-- [Google Colab](https://colab.research.google.com/github/pabroux/mini-code-tutorials/blob/master/tutorial/langage/python/memoize/src/memoize.ipynb)
+- [Google Colab](https://colab.research.google.com/github/pabroux/mini-code-tutorials/blob/main/tutorial/language/python/memoize/src/memoize.ipynb)
 - Script
 
 ### Script version
@@ -23,7 +23,7 @@ Two versions are available:
 
 #### Usage
 
-Everything is well explained in the script [`memoize.py`](https://github.com/pabroux/mini-code-tutorials/blob/master/tutorial/language/python/memoize/src/memoize.py) in the `src` folder. To execute the script, run the following command:
+Everything is well explained in the script [`memoize.py`](https://github.com/pabroux/mini-code-tutorials/blob/main/tutorial/language/python/memoize/src/memoize.py) in the `src` folder. To execute the script, run the following command:
 ```zsh
 python src/memoize.py
 ```

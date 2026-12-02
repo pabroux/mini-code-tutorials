@@ -7,15 +7,16 @@ This is a repository collecting practical code tutorials shared on LinkedIn. Rea
 
 ## 📣 Latest articles
 
+- [Giskard v3 Checks](https://github.com/pabroux/mini-code-tutorials/tree/main/tutorial/ai/llm/giskard-v3-checks)
 - [Pydantic AI](https://github.com/pabroux/mini-code-tutorials/tree/main/tutorial/ai/llm/pydantic-ai)
 - [Python `argparse`](https://github.com/pabroux/mini-code-tutorials/tree/main/tutorial/language/python/argparse)
 - [Git TBD](https://github.com/pabroux/mini-code-tutorials/tree/main/tutorial/tool/git/trunk-based-development)
-- [FastAPI SSE](https://github.com/pabroux/mini-code-tutorials/tree/main/tutorial/web/fastapi/sse)
 
 ## 📚 All tutorials by category
 
 - AI
     - LLM
+        - [Giskard v3 Checks](https://github.com/pabroux/mini-code-tutorials/tree/main/tutorial/ai/llm/giskard-v3-checks)
         - [MCP](https://github.com/pabroux/mini-code-tutorials/tree/main/tutorial/ai/llm/mcp)
         - [MCP Apps](https://github.com/pabroux/mini-code-tutorials/tree/main/tutorial/ai/llm/mcp-apps)
         - [Pydantic AI](https://github.com/pabroux/mini-code-tutorials/tree/main/tutorial/ai/llm/pydantic-ai)

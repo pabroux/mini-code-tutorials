@@ -1,0 +1,7 @@
+[project]
+name = "mini-code-tutorials-giskard-v3-checks"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "giskard[anthropic]>=3.0.1,<4",
+]
